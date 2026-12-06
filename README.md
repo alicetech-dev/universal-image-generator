@@ -1,3 +1,5 @@
+<img src=".github/brand/header.svg" width="100%" alt="Universal Image Generator · a Blackrose Corporation product" />
+
 # Universal Image Generator
 
 An **SDXL batch runner** that loads the base model **once** and keeps it in memory, then processes any number of jobs from JSON without restarting. Built to run on a **6 GB laptop GPU**.
@@ -25,4 +27,11 @@ python universal_image_generator_template.py --matrix --prompt "masterpiece, 1gi
 ```
 
 ---
-Made by [alicetech-dev](https://github.com/alicetech-dev).
+<div align="center">
+
+<img src=".github/brand/logo.svg" width="380" alt="Blackrose Corporation" />
+
+**A Blackrose Corporation product** · founded and led by **Blackrose**, founder &amp; CEO · [github.com/alicetech-dev](https://github.com/alicetech-dev)<br>
+<sub>Un producto de Blackrose Corporation · fundada y dirigida por Blackrose, fundadora y CEO</sub>
+
+</div>
